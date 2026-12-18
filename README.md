@@ -1,6 +1,6 @@
 # Shrirang Bhale
 
-I am a Double Major in MSc. Math & B.E. EEE at BITS Pilani, K. K. Birla Goa Campus. My work focuses on how uncertainty affects financial decisions, from pricing an option to deciding when to rebalance a hedge.
+Double Major in MSc. Math & B.E. EEE at BITS Pilani, K. K. Birla Goa Campus.
 
 [LinkedIn](https://www.linkedin.com/in/shrirang-bhale-1826b6283/)
 
